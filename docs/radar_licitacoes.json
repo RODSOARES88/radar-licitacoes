@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T18:26:53.939398+00:00",
+  "gerado_em": "2026-11-30T23:03:39.817640+00:00",
   "fonte": "PNCP",
   "filtro": "recebendo_proposta + juridico",
   "palavras_chave": [
@@ -18,101 +18,151 @@
     "parecer juridico",
     "recuperacao de creditos tributarios"
   ],
-  "total": 4,
+  "total": 6,
   "items": [
     {
-      "titulo": "Edital nº 15/2026",
-      "descricao": "Contratação de serviços contínuos de audiovisual/multimídia e designer gráfico, a serem executados com regime de dedicação exclusiva de mão de obra, a fim \nde atender as demandas da Escola Superior da Advocacia-Geral da União ESAGU em Brasília/DF, conforme condições e exigências estabelecidas no edital e seus anexos. ",
+      "titulo": "Edital nº 2611.01/2026/2026",
+      "descricao": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA JURÍDICA, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE PEREIRO/CE, ABRANGENDO ATIVIDADES DE ORIENTAÇÃO, ASSESSORAMENTO E SUPORTE JURÍDICO-ADMINISTRATIVO, CONSULTIVO, JUDICIAL E EXTRAJUDICIAL",
       "areas": [
-        "Geral"
+        "Administrativo"
       ],
-      "orgao": "ADVOCACIA GERAL DA UNIAO",
-      "uf": "DF",
-      "municipio": "Brasília",
-      "esfera": "Federal",
-      "modalidade": "Pregão - Eletrônico",
+      "orgao": "MUNICIPIO DE PEREIRO",
+      "uf": "CE",
+      "municipio": "Pereiro",
+      "esfera": "Municipal",
+      "modalidade": "Concorrência - Eletrônica",
       "situacao": "Divulgada no PNCP",
       "valor": null,
-      "data_publicacao": "2026-11-25T04:00:17.908506",
-      "data_fim_vigencia": "2026-12-10T10:00",
-      "url": "https://pncp.gov.br/app/editais/26994558000123/2026/201",
+      "data_publicacao": "2026-11-27T09:14:41.747133562",
+      "data_fim_vigencia": "2027-01-20T08:00",
+      "url": "https://pncp.gov.br/app/editais/07570518000100/2026/67",
       "matched_keywords": [
-        "servicos de advocacia"
+        "consultoria juridica"
       ],
       "bandeira": "cinza",
-      "resumo": "Contrato 1m em Brasília/DF. valor nao informado na busca. sem presencial detectado.",
+      "resumo": "Contrato 1m em Pereiro/CE. valor nao informado na busca. sem presencial detectado.",
       "lucro": null,
       "trofeu": null
     },
     {
-      "titulo": "Edital nº 24/2026",
-      "descricao": "Contratação de serviços contínuos de copeiragem com dedicação exclusiva de mão de obra, garçons por demanda e fornecimento de utensílios, equipamentos, materiais, produtos e insumos necessários por demanda para atender as unidades da Advocacia-Geral da União, em Minas Gerais, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.\n",
+      "titulo": "Edital nº 001/2026",
+      "descricao": "[LICITANET] - CONTRATAÇÃO DE SOCIEDADE DE ADVOGADOS ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE ASSESSORIA E CONSULTORIA JURÍDICA PARA ATENDER À FUNDAÇÃO HOSPITALAR MUNICIPAL JOÃO HENRIQUE – CONCEIÇÃO DAS ALAGOAS/MG.",
       "areas": [
         "Geral"
       ],
-      "orgao": "ADVOCACIA GERAL DA UNIAO",
+      "orgao": "FUNDACAO HOSPITALAR MUNICIPAL JOAO HENRIQUE",
       "uf": "MG",
-      "municipio": "Belo Horizonte",
+      "municipio": "Conceição das Alagoas",
+      "esfera": "Municipal",
+      "modalidade": "Concorrência - Eletrônica",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-11-18T13:08:09.526471",
+      "data_fim_vigencia": "2026-12-11T13:00",
+      "url": "https://pncp.gov.br/app/editais/09281224000193/2026/29",
+      "matched_keywords": [
+        "consultoria juridica"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Conceição das Alagoas/MG. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital de Chamamento Público nº 3 | Processo 74/2025",
+      "descricao": "Credenciamento de PESSOAS JURIDICAS para atender futura e eventual demanda de horas engenharias e arquitetura e urbanismo dos municipios consorciados  conforme disposicoes deste Edital e seus Anexos.",
+      "areas": [
+        "Geral"
+      ],
+      "orgao": "CONSORCIO DE DESENVOLVIMENTO INTERMUNICIPAL DOS MUNICIPIOS DO ALTO JACUI E ALTO DA SERRA BOTUCARAI/RS",
+      "uf": "RS",
+      "municipio": "Ibirubá",
+      "esfera": "Não se aplica",
+      "modalidade": "Credenciamento",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2025-10-24T10:10:09.734565",
+      "data_fim_vigencia": "2030-10-27T17:00",
+      "url": "https://pncp.gov.br/app/editais/03656200000195/2025/92",
+      "matched_keywords": [
+        "consultoria juridica"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 60m em Ibirubá/RS. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº RET001/2026",
+      "descricao": "Contratação de Empresa Especializada Para a Prestação de Serviços Advocatícios Destinados à Assessoria e Consultoria Jurídica, Abrangendo Todas as Secretarias e Setores da Administração Pública Direta, bem como para atuação Técnica e Jurídica na Defesa do Município perante o Tribunal de Contas do Estado de São Paulo",
+      "areas": [
+        "Administrativo"
+      ],
+      "orgao": "MUNICIPIO DE COSMOPOLIS",
+      "uf": "SP",
+      "municipio": "Cosmópolis",
+      "esfera": "Municipal",
+      "modalidade": "Concorrência - Presencial",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-09-22T11:06:36.616993",
+      "data_fim_vigencia": "2026-12-10T09:00",
+      "url": "https://pncp.gov.br/app/editais/44730331000152/2026/86",
+      "matched_keywords": [
+        "consultoria juridica"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Cosmópolis/SP. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº 36/2026",
+      "descricao": "Contratação de pessoa jurídica especializada para prestação de serviços técnicos profissionais de assessoria e consultoria jurídica trabalhista, de natureza continuada, nas áreas contenciosa, consultiva, preventiva e estratégica, destinados ao atendimento das demandas do Conselho Regional de Medicina do Estado de Santa Catarina – CRM-SC,",
+      "areas": [
+        "Tributario",
+        "Trabalhista"
+      ],
+      "orgao": "CONSELHO REGIONAL DE MEDICINA DO EST DE SANTA CATARINA",
+      "uf": "SC",
+      "municipio": "Florianópolis",
       "esfera": "Federal",
+      "modalidade": "Concorrência - Eletrônica",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-08-27T08:36:27.398492",
+      "data_fim_vigencia": "2026-12-17T10:00",
+      "url": "https://pncp.gov.br/app/editais/79831566000115/2026/27",
+      "matched_keywords": [
+        "consultoria juridica",
+        "contencioso trabalhista"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Florianópolis/SC. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº PCE 7/2026",
+      "descricao": "Contratação de empresa especializada para prestação de serviços de inventário físico, avaliação patrimonial e implementação de software de Gerenciamento Eletrônico de Arquivo Morto (GED), incluindo todas as funcionalidades e suporte necessários, para a Câmara Municipal de Quatro Barras/PR. Os serviços visam à regularização e atualização do controle patrimonial e à gestão eficiente de documentos e processos arquivados, em conformidade com as normas contábeis e legais aplicáveis ao setor público. Conforme especificações do TR. Em consonância com o parecer jurídico 143/2026.",
+      "areas": [
+        "Geral"
+      ],
+      "orgao": "CAMARA MUNICIPAL DE QUATRO BARRAS",
+      "uf": "PR",
+      "municipio": "Quatro Barras",
+      "esfera": "Municipal",
       "modalidade": "Pregão - Eletrônico",
       "situacao": "Divulgada no PNCP",
       "valor": null,
-      "data_publicacao": "2026-11-12T04:00:32.282288",
-      "data_fim_vigencia": "2026-11-30T10:00",
-      "url": "https://pncp.gov.br/app/editais/26994558000123/2026/191",
+      "data_publicacao": "2026-11-24T15:23:39.334352548",
+      "data_fim_vigencia": "2026-12-09T08:55",
+      "url": "https://pncp.gov.br/app/editais/02177287000155/2026/44",
       "matched_keywords": [
-        "servicos de advocacia"
+        "parecer juridico"
       ],
       "bandeira": "cinza",
-      "resumo": "Contrato 1m em Belo Horizonte/MG. valor nao informado na busca. sem presencial detectado.",
-      "lucro": null,
-      "trofeu": null
-    },
-    {
-      "titulo": "Edital de Chamamento Público nº 01/2025-CHPC/2035",
-      "descricao": "Credenciamento de serviços advocatícios destinados à VDP (Verba de Desempenho Parlamentar) da Câmara Municipal de Sobral-CE.",
-      "areas": [
-        "Geral"
-      ],
-      "orgao": "MUNICIPIO DE SOBRAL/CAMARA MUNICIPAL",
-      "uf": "CE",
-      "municipio": "Sobral",
-      "esfera": "Municipal",
-      "modalidade": "Credenciamento",
-      "situacao": "Divulgada no PNCP",
-      "valor": null,
-      "data_publicacao": "2025-02-25T08:41:48.089097",
-      "data_fim_vigencia": "2035-02-23T23:59",
-      "url": "https://pncp.gov.br/app/editais/09485046000112/2035/1",
-      "matched_keywords": [
-        "servicos de advocacia"
-      ],
-      "bandeira": "cinza",
-      "resumo": "Contrato 121m em Sobral/CE. valor nao informado na busca. sem presencial detectado.",
-      "lucro": null,
-      "trofeu": null
-    },
-    {
-      "titulo": "Edital de Chamamento Público nº 01/2024-CHPC/2034",
-      "descricao": "Credenciamento de serviços advocatícios destinados à VDP (Verba de Desempenho Parlamentar) da Câmara Municipal de Sobral-CE.",
-      "areas": [
-        "Geral"
-      ],
-      "orgao": "MUNICIPIO DE SOBRAL/CAMARA MUNICIPAL",
-      "uf": "CE",
-      "municipio": "Sobral",
-      "esfera": "Municipal",
-      "modalidade": "Credenciamento",
-      "situacao": "Divulgada no PNCP",
-      "valor": null,
-      "data_publicacao": "2024-06-11T12:30:45.066675",
-      "data_fim_vigencia": "2034-06-11T13:00",
-      "url": "https://pncp.gov.br/app/editais/09485046000112/2034/1",
-      "matched_keywords": [
-        "servicos de advocacia"
-      ],
-      "bandeira": "cinza",
-      "resumo": "Contrato 121m em Sobral/CE. valor nao informado na busca. sem presencial detectado.",
+      "resumo": "Contrato 1m em Quatro Barras/PR. valor nao informado na busca. sem presencial detectado.",
       "lucro": null,
       "trofeu": null
     }
