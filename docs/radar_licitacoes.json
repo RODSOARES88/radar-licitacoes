@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T18:35:04.136136+00:00",
+  "gerado_em": "2026-12-06T18:28:44.119759+00:00",
   "fonte": "PNCP",
   "filtro": "recebendo_proposta + juridico",
   "palavras_chave": [
@@ -18,7 +18,7 @@
     "parecer juridico",
     "recuperacao de creditos tributarios"
   ],
-  "total": 7,
+  "total": 6,
   "items": [
     {
       "titulo": "Edital nº 001/2026",
@@ -61,8 +61,7 @@
       "data_fim_vigencia": "2035-02-23T23:59",
       "url": "https://pncp.gov.br/app/editais/09485046000112/2035/1",
       "matched_keywords": [
-        "sociedade de advogados",
-        "servicos advocaticios"
+        "sociedade de advogados"
       ],
       "bandeira": "cinza",
       "resumo": "Contrato 121m em Sobral/CE. valor nao informado na busca. sem presencial detectado.",
@@ -111,8 +110,7 @@
       "data_fim_vigencia": "2029-07-20T23:59",
       "url": "https://pncp.gov.br/app/editais/46523023000181/2025/78",
       "matched_keywords": [
-        "sociedade de advogados",
-        "servicos advocaticios"
+        "sociedade de advogados"
       ],
       "bandeira": "cinza",
       "resumo": "Contrato 48m em Cajamar/SP. valor nao informado na busca. sem presencial detectado.",
@@ -136,8 +134,7 @@
       "data_fim_vigencia": "2034-06-11T13:00",
       "url": "https://pncp.gov.br/app/editais/09485046000112/2034/1",
       "matched_keywords": [
-        "sociedade de advogados",
-        "servicos advocaticios"
+        "sociedade de advogados"
       ],
       "bandeira": "cinza",
       "resumo": "Contrato 121m em Sobral/CE. valor nao informado na busca. sem presencial detectado.",
@@ -145,50 +142,27 @@
       "trofeu": null
     },
     {
-      "titulo": "Aviso de Contratação Direta nº 000032/2026",
-      "descricao": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE ASSESSORIA JURÍDICA E CONSULTORIA EM DESENVOLVIMENTO MUNICIPAL TRIBUTÁRIO E ADMINISTRATIVO, DESTINADA AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE FAZENDA DO MUNICÍPIO DE SANTA RITA DO ITUÊTO/MG.",
+      "titulo": "Edital nº 36/2026",
+      "descricao": "Contratação de pessoa jurídica especializada para prestação de serviços técnicos profissionais de assessoria e consultoria jurídica trabalhista, de natureza continuada, nas áreas contenciosa, consultiva, preventiva e estratégica, destinados ao atendimento das demandas do Conselho Regional de Medicina do Estado de Santa Catarina – CRM-SC,",
       "areas": [
-        "Administrativo"
+        "Tributario",
+        "Trabalhista"
       ],
-      "orgao": "MUNICIPIO DE SANTA RITA DO ITUETO",
-      "uf": "MG",
-      "municipio": "Santa Rita do Itueto",
-      "esfera": "Municipal",
-      "modalidade": "Dispensa",
+      "orgao": "CONSELHO REGIONAL DE MEDICINA DO EST DE SANTA CATARINA",
+      "uf": "SC",
+      "municipio": "Florianópolis",
+      "esfera": "Federal",
+      "modalidade": "Concorrência - Eletrônica",
       "situacao": "Divulgada no PNCP",
       "valor": null,
-      "data_publicacao": "2026-12-04T15:26:52.377975225",
-      "data_fim_vigencia": "2026-12-09T16:00",
-      "url": "https://pncp.gov.br/app/editais/18413187000110/2026/106",
+      "data_publicacao": "2026-08-27T08:36:27.398492",
+      "data_fim_vigencia": "2026-12-17T10:00",
+      "url": "https://pncp.gov.br/app/editais/79831566000115/2026/27",
       "matched_keywords": [
-        "assessoria juridica"
+        "contencioso trabalhista"
       ],
       "bandeira": "cinza",
-      "resumo": "Contrato 1m em Santa Rita do Itueto/MG. valor nao informado na busca. sem presencial detectado.",
-      "lucro": null,
-      "trofeu": null
-    },
-    {
-      "titulo": "Edital nº RET001/2026",
-      "descricao": "Contratação de Empresa Especializada Para a Prestação de Serviços Advocatícios Destinados à Assessoria e Consultoria Jurídica, Abrangendo Todas as Secretarias e Setores da Administração Pública Direta, bem como para atuação Técnica e Jurídica na Defesa do Município perante o Tribunal de Contas do Estado de São Paulo",
-      "areas": [
-        "Administrativo"
-      ],
-      "orgao": "MUNICIPIO DE COSMOPOLIS",
-      "uf": "SP",
-      "municipio": "Cosmópolis",
-      "esfera": "Municipal",
-      "modalidade": "Concorrência - Presencial",
-      "situacao": "Divulgada no PNCP",
-      "valor": null,
-      "data_publicacao": "2026-09-22T11:06:36.616993",
-      "data_fim_vigencia": "2026-12-10T09:00",
-      "url": "https://pncp.gov.br/app/editais/44730331000152/2026/86",
-      "matched_keywords": [
-        "servicos advocaticios"
-      ],
-      "bandeira": "cinza",
-      "resumo": "Contrato 1m em Cosmópolis/SP. valor nao informado na busca. sem presencial detectado.",
+      "resumo": "Contrato 1m em Florianópolis/SC. valor nao informado na busca. sem presencial detectado.",
       "lucro": null,
       "trofeu": null
     }
