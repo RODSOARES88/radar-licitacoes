@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T07:15:46.762574+00:00",
+  "gerado_em": "2026-12-16T04:37:54.264992+00:00",
   "fonte": "PNCP",
   "filtro": "recebendo_proposta + juridico",
   "palavras_chave": [
@@ -18,29 +18,102 @@
     "parecer juridico",
     "recuperacao de creditos tributarios"
   ],
-  "total": 1,
+  "total": 4,
   "items": [
     {
-      "titulo": "Edital de Chamamento Público nº 3 | Processo 74/2025",
-      "descricao": "Credenciamento de PESSOAS JURIDICAS para atender futura e eventual demanda de horas engenharias e arquitetura e urbanismo dos municipios consorciados  conforme disposicoes deste Edital e seus Anexos.",
+      "titulo": "Aviso de Contratação Direta nº 135/2026",
+      "descricao": "Fornecimento, fabricação, montagem e instalação de 4 (quatro) armários sob medida destinados à Assessoria Jurídica do Conselho Regional de Contabilidade de Minas Gerais – CRCMG.",
       "areas": [
         "Geral"
       ],
-      "orgao": "CONSORCIO DE DESENVOLVIMENTO INTERMUNICIPAL DOS MUNICIPIOS DO ALTO JACUI E ALTO DA SERRA BOTUCARAI/RS",
-      "uf": "RS",
-      "municipio": "Ibirubá",
-      "esfera": "Não se aplica",
-      "modalidade": "Credenciamento",
+      "orgao": "CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS",
+      "uf": "MG",
+      "municipio": "Belo Horizonte",
+      "esfera": "Federal",
+      "modalidade": "Dispensa",
       "situacao": "Divulgada no PNCP",
       "valor": null,
-      "data_publicacao": "2025-10-24T10:10:09.734565",
-      "data_fim_vigencia": "2030-10-27T17:00",
-      "url": "https://pncp.gov.br/app/editais/03656200000195/2025/92",
+      "data_publicacao": "2026-12-11T16:46:55.747438",
+      "data_fim_vigencia": "2026-12-21T08:00",
+      "url": "https://pncp.gov.br/app/editais/17188574000138/2026/138",
       "matched_keywords": [
-        "consultoria juridica"
+        "assessoria juridica"
       ],
       "bandeira": "cinza",
-      "resumo": "Contrato 60m em Ibirubá/RS. valor nao informado na busca. sem presencial detectado.",
+      "resumo": "Contrato 1m em Belo Horizonte/MG. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº 2611.01/2026/2026",
+      "descricao": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA JURÍDICA, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE PEREIRO/CE, ABRANGENDO ATIVIDADES DE ORIENTAÇÃO, ASSESSORAMENTO E SUPORTE JURÍDICO-ADMINISTRATIVO, CONSULTIVO, JUDICIAL E EXTRAJUDICIAL",
+      "areas": [
+        "Administrativo"
+      ],
+      "orgao": "MUNICIPIO DE PEREIRO",
+      "uf": "CE",
+      "municipio": "Pereiro",
+      "esfera": "Municipal",
+      "modalidade": "Concorrência - Eletrônica",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-11-27T09:14:41.747133562",
+      "data_fim_vigencia": "2027-01-20T08:00",
+      "url": "https://pncp.gov.br/app/editais/07570518000100/2026/67",
+      "matched_keywords": [
+        "assessoria juridica"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Pereiro/CE. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº 000151/2026",
+      "descricao": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CESSÃO DE DIREITO DE USO DE SOFTWARE, 100% ACESSÍVEL VIA WEB, PARA REALIZAÇÃO DA GESTÃO, MONITORAMENTO E AUDITORIA DA APURAÇÃO DO VALOR ADICIONADO FISCAL – VAF, INCLUINDO TREINAMENTO, SUPORTE TÉCNICO, AUXÍLIO E ASSESSORIA JURÍDICA/FISCAL NA IMPUGNAÇÃO DO ÍNDICE PROVISÓRIO E DEFINITIVO, POR UM PERÍODO DE 12 MESES",
+      "areas": [
+        "Tributario"
+      ],
+      "orgao": "MUNICIPIO DE TRES CORACOES",
+      "uf": "MG",
+      "municipio": "Três Corações",
+      "esfera": "Municipal",
+      "modalidade": "Pregão - Eletrônico",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-11-25T10:17:23.448519809",
+      "data_fim_vigencia": "2026-12-17T14:00",
+      "url": "https://pncp.gov.br/app/editais/17955535000119/2026/330",
+      "matched_keywords": [
+        "assessoria juridica"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Evento unico em Três Corações/MG. valor nao informado na busca. presenca esporadico (1x/mes). logistica ~R$ 350/mes.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº 36/2026",
+      "descricao": "Contratação de pessoa jurídica especializada para prestação de serviços técnicos profissionais de assessoria e consultoria jurídica trabalhista, de natureza continuada, nas áreas contenciosa, consultiva, preventiva e estratégica, destinados ao atendimento das demandas do Conselho Regional de Medicina do Estado de Santa Catarina – CRM-SC,",
+      "areas": [
+        "Tributario",
+        "Trabalhista"
+      ],
+      "orgao": "CONSELHO REGIONAL DE MEDICINA DO EST DE SANTA CATARINA",
+      "uf": "SC",
+      "municipio": "Florianópolis",
+      "esfera": "Federal",
+      "modalidade": "Concorrência - Eletrônica",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-08-27T08:36:27.398492",
+      "data_fim_vigencia": "2026-12-17T10:00",
+      "url": "https://pncp.gov.br/app/editais/79831566000115/2026/27",
+      "matched_keywords": [
+        "assessoria juridica"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Florianópolis/SC. valor nao informado na busca. sem presencial detectado.",
       "lucro": null,
       "trofeu": null
     }
