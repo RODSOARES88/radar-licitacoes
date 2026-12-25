@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T16:58:53.360131+00:00",
+  "gerado_em": "2026-12-25T16:59:43.042000+00:00",
   "fonte": "PNCP",
   "filtro": "recebendo_proposta + juridico",
   "palavras_chave": [
@@ -18,78 +18,101 @@
     "parecer juridico",
     "recuperacao de creditos tributarios"
   ],
-  "total": 3,
+  "total": 4,
   "items": [
     {
-      "titulo": "Aviso de Contratação Direta nº 138/2026",
-      "descricao": "De acordo com o DIEx nº 9959-SALC/Div Adm Cmdo 12ª RM/Cmdo 12ª RM, de 26 de agosto de 2026, o Pregão Eletrônico nº 18/2026, destinado ao Quantitativo de Rancho (QR), encontra-se em fase de saneamento das recomendações da Consultoria Jurídica da União (CJU), e que as Atas de Registro de Preços decorrentes do Pregão nº 90004/2025 possuem vencimentos gradativos, com início em 03 SET 26 e término das últimas Atas ao final de NOV 26, torna-se necessário prevenir  descontinuidade no fornecimento",
+      "titulo": "Edital nº 127/2026",
+      "descricao": "Contratação de licenças de uso de softwares destinados ao acesso a bancos de imagens, produção criativa e trilhas sonoras, de forma a atender às necessidades da Assessoria Especial de Comunicação Social da Advocacia-Geral da União (ASCOM/AGU).",
       "areas": [
         "Geral"
       ],
-      "orgao": "COMANDO DO EXERCITO",
-      "uf": "AM",
-      "municipio": "Manaus",
+      "orgao": "ADVOCACIA GERAL DA UNIAO",
+      "uf": "DF",
+      "municipio": "Brasília",
       "esfera": "Federal",
-      "modalidade": "Dispensa",
-      "situacao": "Divulgada no PNCP",
-      "valor": null,
-      "data_publicacao": "2026-12-21T13:02:43.410811",
-      "data_fim_vigencia": "2026-12-28T08:00",
-      "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26496",
-      "matched_keywords": [
-        "consultoria juridica"
-      ],
-      "bandeira": "cinza",
-      "resumo": "Contrato 1m em Manaus/AM. valor nao informado na busca. sem presencial detectado.",
-      "lucro": null,
-      "trofeu": null
-    },
-    {
-      "titulo": "Edital nº 2611.01/2026/2026",
-      "descricao": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA JURÍDICA, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE PEREIRO/CE, ABRANGENDO ATIVIDADES DE ORIENTAÇÃO, ASSESSORAMENTO E SUPORTE JURÍDICO-ADMINISTRATIVO, CONSULTIVO, JUDICIAL E EXTRAJUDICIAL",
-      "areas": [
-        "Administrativo"
-      ],
-      "orgao": "MUNICIPIO DE PEREIRO",
-      "uf": "CE",
-      "municipio": "Pereiro",
-      "esfera": "Municipal",
-      "modalidade": "Concorrência - Eletrônica",
-      "situacao": "Divulgada no PNCP",
-      "valor": null,
-      "data_publicacao": "2026-11-27T09:14:41.747133562",
-      "data_fim_vigencia": "2027-01-20T08:00",
-      "url": "https://pncp.gov.br/app/editais/07570518000100/2026/67",
-      "matched_keywords": [
-        "consultoria juridica"
-      ],
-      "bandeira": "cinza",
-      "resumo": "Contrato 1m em Pereiro/CE. valor nao informado na busca. sem presencial detectado.",
-      "lucro": null,
-      "trofeu": null
-    },
-    {
-      "titulo": "Edital nº 140 | Processo 314/2026",
-      "descricao": "CONTRATACAO DE SERVICOS TECNICOS PROFISSIONAIS ESPECIALIZADOS PARA A ELABORACAO DE CALCULOS JUDICIAIS  NAS ESFERAS ESTADUAL  FEDERAL  TRABALHISTA E CIVEL  BEM COMO CALCULOS EXTRAJUDICIAIS  DESTINADOS A ATENDER AS DEMANDAS DO DEPARTAMENTO JURIDICO MUNICIPAL  EM DECORRENCIA DE SUA ATUACAO DIARIA EM ACOES JUDICIAIS.",
-      "areas": [
-        "Tributario",
-        "Trabalhista"
-      ],
-      "orgao": "MUNICIPIO DE GUARIBA",
-      "uf": "SP",
-      "municipio": "Guariba",
-      "esfera": "Municipal",
       "modalidade": "Pregão - Eletrônico",
       "situacao": "Divulgada no PNCP",
       "valor": null,
-      "data_publicacao": "2026-12-16T15:45:11.783222034",
-      "data_fim_vigencia": "2027-01-07T07:30",
-      "url": "https://pncp.gov.br/app/editais/48664304000180/2026/305",
+      "data_publicacao": "2026-12-24T04:00:02.083816",
+      "data_fim_vigencia": "2027-01-13T10:00",
+      "url": "https://pncp.gov.br/app/editais/26994558000123/2026/225",
       "matched_keywords": [
-        "parecer juridico"
+        "servicos de advocacia"
       ],
       "bandeira": "cinza",
-      "resumo": "Contrato 1m em Guariba/SP. valor nao informado na busca. presenca intenso (16x/mes). logistica ~R$ 14.800/mes.",
+      "resumo": "Contrato 1m em Brasília/DF. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº 15/2026",
+      "descricao": "Contratação de serviços contínuos de audiovisual/multimídia e designer gráfico, a serem executados com regime de dedicação exclusiva de mão de obra, a fim \nde atender as demandas da Escola Superior da Advocacia-Geral da União ESAGU em Brasília/DF, conforme condições e exigências estabelecidas no edital e seus anexos. ",
+      "areas": [
+        "Geral"
+      ],
+      "orgao": "ADVOCACIA GERAL DA UNIAO",
+      "uf": "DF",
+      "municipio": "Brasília",
+      "esfera": "Federal",
+      "modalidade": "Pregão - Eletrônico",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-11-25T04:00:17.908506",
+      "data_fim_vigencia": "2026-12-29T10:00",
+      "url": "https://pncp.gov.br/app/editais/26994558000123/2026/201",
+      "matched_keywords": [
+        "servicos de advocacia"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Brasília/DF. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital de Chamamento Público nº 01/2025-CHPC/2035",
+      "descricao": "Credenciamento de serviços advocatícios destinados à VDP (Verba de Desempenho Parlamentar) da Câmara Municipal de Sobral-CE.",
+      "areas": [
+        "Geral"
+      ],
+      "orgao": "MUNICIPIO DE SOBRAL/CAMARA MUNICIPAL",
+      "uf": "CE",
+      "municipio": "Sobral",
+      "esfera": "Municipal",
+      "modalidade": "Credenciamento",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2025-02-25T08:41:48.089097",
+      "data_fim_vigencia": "2035-02-23T23:59",
+      "url": "https://pncp.gov.br/app/editais/09485046000112/2035/1",
+      "matched_keywords": [
+        "servicos de advocacia"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 121m em Sobral/CE. valor nao informado na busca. sem presencial detectado.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital de Chamamento Público nº 01/2024-CHPC/2034",
+      "descricao": "Credenciamento de serviços advocatícios destinados à VDP (Verba de Desempenho Parlamentar) da Câmara Municipal de Sobral-CE.",
+      "areas": [
+        "Geral"
+      ],
+      "orgao": "MUNICIPIO DE SOBRAL/CAMARA MUNICIPAL",
+      "uf": "CE",
+      "municipio": "Sobral",
+      "esfera": "Municipal",
+      "modalidade": "Credenciamento",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2024-06-11T12:30:45.066675",
+      "data_fim_vigencia": "2034-06-11T13:00",
+      "url": "https://pncp.gov.br/app/editais/09485046000112/2034/1",
+      "matched_keywords": [
+        "servicos de advocacia"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 121m em Sobral/CE. valor nao informado na busca. sem presencial detectado.",
       "lucro": null,
       "trofeu": null
     }
