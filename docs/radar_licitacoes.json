@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-31T17:40:33.312951+00:00",
+  "gerado_em": "2027-01-01T17:54:00.273594+00:00",
   "fonte": "PNCP",
   "filtro": "recebendo_proposta + juridico",
   "palavras_chave": [
@@ -18,7 +18,7 @@
     "parecer juridico",
     "recuperacao de creditos tributarios"
   ],
-  "total": 2,
+  "total": 3,
   "items": [
     {
       "titulo": "Edital nº 36/2026",
@@ -38,8 +38,8 @@
       "data_fim_vigencia": "2027-02-24T10:00",
       "url": "https://pncp.gov.br/app/editais/79831566000115/2026/27",
       "matched_keywords": [
-        "consultoria juridica",
-        "assessoria juridica"
+        "assessoria juridica",
+        "contencioso trabalhista"
       ],
       "bandeira": "cinza",
       "resumo": "Contrato 1m em Florianópolis/SC. valor nao informado na busca. sem presencial detectado.",
@@ -63,11 +63,36 @@
       "data_fim_vigencia": "2027-02-23T12:59",
       "url": "https://pncp.gov.br/app/editais/17947623000179/2026/43",
       "matched_keywords": [
-        "consultoria juridica",
-        "assessoria juridica"
+        "assessoria juridica",
+        "parecer juridico"
       ],
       "bandeira": "cinza",
       "resumo": "Contrato 1m em Miradouro/MG. valor nao informado na busca. presenca intenso (16x/mes). logistica ~R$ 7.600/mes.",
+      "lucro": null,
+      "trofeu": null
+    },
+    {
+      "titulo": "Edital nº 140 | Processo 314/2026",
+      "descricao": "CONTRATACAO DE SERVICOS TECNICOS PROFISSIONAIS ESPECIALIZADOS PARA A ELABORACAO DE CALCULOS JUDICIAIS  NAS ESFERAS ESTADUAL  FEDERAL  TRABALHISTA E CIVEL  BEM COMO CALCULOS EXTRAJUDICIAIS  DESTINADOS A ATENDER AS DEMANDAS DO DEPARTAMENTO JURIDICO MUNICIPAL  EM DECORRENCIA DE SUA ATUACAO DIARIA EM ACOES JUDICIAIS.",
+      "areas": [
+        "Tributario",
+        "Trabalhista"
+      ],
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "uf": "SP",
+      "municipio": "Guariba",
+      "esfera": "Municipal",
+      "modalidade": "Pregão - Eletrônico",
+      "situacao": "Divulgada no PNCP",
+      "valor": null,
+      "data_publicacao": "2026-12-16T15:45:11.783222034",
+      "data_fim_vigencia": "2027-01-07T07:30",
+      "url": "https://pncp.gov.br/app/editais/48664304000180/2026/305",
+      "matched_keywords": [
+        "parecer juridico"
+      ],
+      "bandeira": "cinza",
+      "resumo": "Contrato 1m em Guariba/SP. valor nao informado na busca. presenca intenso (16x/mes). logistica ~R$ 14.800/mes.",
       "lucro": null,
       "trofeu": null
     }
